@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+oracledb>=2.0.0
+matplotlib
+python-dotenv
+numpy
+scipy

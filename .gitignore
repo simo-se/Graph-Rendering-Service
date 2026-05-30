@@ -1,0 +1,19 @@
+.env
+README.txt
+MYIP
+Wallet_AUTOSTORICHE.zip
+oracle_wallet
+
+# Local certificate & letsencrypt data
+certbot/
+
+# Python cache & backup files
+__pycache__/
+*.pyc
+app_bk/
+
+# Nginx config backups
+nginx/default.conf_*
+
+# Test assets
+test.png
