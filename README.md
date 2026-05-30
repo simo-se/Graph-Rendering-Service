@@ -1,4 +1,4 @@
-# Pricing Graph Rendering Service (Anti-Scraping API)
+# Graph Rendering Service (Anti-Scraping API)
 
 This project is a microservice-based web API designed to serve price trend data over time. 
 
